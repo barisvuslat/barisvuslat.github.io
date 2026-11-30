@@ -187,6 +187,7 @@ h1 { font-size: clamp(2.5rem, 1.35rem + 4.1vw, 4.5rem); max-width: 10.2em; margi
 .row h3 + p { margin-top: .2rem; }
 .sounding { position: absolute; z-index: 8; right: max(var(--gutter), calc((100% - 76rem) / 2)); top: -1rem; height: calc(100% + 1rem); width: 11rem; pointer-events: none; }
 
+.h-a { display: block; text-wrap: balance; }
 @media (min-width: 40.01em) { .hl { display: inline-block; max-width: 100%; } }
 
 /* sub pages */
